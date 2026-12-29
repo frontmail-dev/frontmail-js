@@ -1,6 +1,6 @@
 {
   "name": "@frontmail/svelte",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Svelte 5 helpers for Frontmail: createFrontmail stores, use:frontmailForm action and FrontmailForm component.",
   "private": false,
   "type": "module",

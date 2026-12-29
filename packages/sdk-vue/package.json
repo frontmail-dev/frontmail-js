@@ -1,6 +1,6 @@
 {
   "name": "@frontmail/vue",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Vue 3 plugin, composables and <FrontmailForm> for Frontmail.",
   "private": false,
   "type": "module",

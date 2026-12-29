@@ -1,6 +1,6 @@
 {
   "name": "@frontmail/sdk-core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Isomorphic zero-dependency core of the Frontmail SDKs: HTTP client with retries, idempotency keys, typed errors, Turnstile and client-side guards.",
   "private": false,
   "type": "module",

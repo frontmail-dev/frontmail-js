@@ -1,6 +1,6 @@
 {
   "name": "@frontmail/react-native",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "React Native bindings for Frontmail: FrontmailProvider, useSendEmail, AsyncStorage-backed limitRate and a Turnstile WebView.",
   "private": false,
   "type": "module",
